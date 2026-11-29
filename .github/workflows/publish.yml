@@ -1,0 +1,78 @@
+name: Publish job post
+
+# The scheduled Claude run pushes the poster + a queue/<name>.yaml file.
+# That push starts this workflow, which posts to Instagram + Threads through
+# Meta's official APIs and appends the media IDs to posted-jobs.md.
+on:
+  push:
+    branches: [main]
+    paths: ["queue/**"]
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Post id to (re)try, e.g. queue/2026-12-01_acme_devops-engineer (blank = all pending)"
+        required: false
+      platforms:
+        description: "Comma-separated subset: instagram,threads (blank = both)"
+        required: false
+      dry_run:
+        description: "Validate only, don't post"
+        type: boolean
+        default: false
+
+concurrency:
+  group: social-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # commit state/published.json + posted-jobs.md
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: publisher/requirements.txt
+
+      - run: pip install -r publisher/requirements.txt
+
+      - name: Publish
+        env:
+          SPEC_DIRS: queue
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION }}
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+          POST_TIMEZONE: ${{ vars.POST_TIMEZONE }}
+          IN_ONLY: ${{ inputs.only }}
+          IN_PLATFORMS: ${{ inputs.platforms }}
+          IN_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          args=()
+          if [ -n "$IN_ONLY" ]; then args+=(--only "$IN_ONLY"); fi
+          if [ -n "$IN_PLATFORMS" ]; then args+=(--platforms "$IN_PLATFORMS"); fi
+          if [ "$IN_DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          python -m publisher "${args[@]}"
+
+      - name: Commit state + log
+        if: always()
+        run: |
+          git add state/ posted-jobs.md
+          git diff --cached --quiet && exit 0
+          git config user.name  "jobdeck-publisher[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Log published job post [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep 5
+          done
+          echo "::error::could not push state — re-running may repost"
+          exit 1

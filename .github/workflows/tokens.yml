@@ -1,0 +1,45 @@
+name: Token refresh & health
+
+# Threads long-lived tokens expire after ~60 days; refreshing weekly keeps them alive.
+# The Meta System User token doesn't expire, but a revoked one fails here first.
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # Mondays 08:47 IST
+  workflow_dispatch:
+
+jobs:
+  tokens:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh Threads token
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_SECRETS_PAT }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::GH_SECRETS_PAT not set — skipping Threads refresh (token expires in ~60 days)"
+            exit 0
+          fi
+          resp=$(curl -sf "https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=${THREADS_ACCESS_TOKEN}") \
+            || { echo "::error::Threads token refresh failed — regenerate it (docs/DIRECT-POSTING.md)"; exit 1; }
+          new=$(echo "$resp" | jq -r .access_token)
+          days=$(( $(echo "$resp" | jq -r .expires_in) / 86400 ))
+          echo "::add-mask::$new"
+          gh secret set THREADS_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" --body "$new"
+          echo "Threads token refreshed, valid ~${days} days"
+
+      - name: Check tokens
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          V: ${{ vars.GRAPH_API_VERSION || 'v26.0' }}
+        run: |
+          fail=0
+          check() {  # name url
+            if out=$(curl -sf "$2"); then echo "✓ $1: $(echo "$out" | jq -c 'del(.id)')"; else echo "::error::$1 check failed"; fail=1; fi
+          }
+          check "Instagram" "https://graph.facebook.com/$V/$IG_USER_ID?fields=username&access_token=$META_ACCESS_TOKEN"
+          check "IG quota"  "https://graph.facebook.com/$V/$IG_USER_ID/content_publishing_limit?fields=quota_usage,config&access_token=$META_ACCESS_TOKEN"
+          check "Threads"   "https://graph.threads.net/v1.0/me?fields=username&access_token=$THREADS_ACCESS_TOKEN"
+          exit $fail
