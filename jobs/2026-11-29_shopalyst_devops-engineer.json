@@ -1,0 +1,21 @@
+{
+  "role": "DevOps Engineer",
+  "role_slug": "devops-engineer",
+  "level_slug": "mid",
+  "company": "Shopalyst",
+  "experience": "3+ Years",
+  "experience_note": "AWS cloud infrastructure",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Full-time · AWS + GCP",
+  "city": "Trivandrum",
+  "location_note": "Thiruvananthapuram, Kerala",
+  "openings": "Hiring now",
+  "openings_note": "Full-time role",
+  "skills": ["AWS", "Terraform", "Ansible", "Python", "Bash", "Linux", "Nginx", "Git", "CI/CD"],
+  "eligibility": "3+ yrs managing AWS infra (EC2, VPC, IAM, RDS, Lambda), IaC with Terraform/Ansible, Linux, scripting, 24x7 uptime.",
+  "source": "JoinDevOps",
+  "posted": "28 Nov 2026",
+  "role_art": "cloud",
+  "apply_url": "https://jobs.joindevops.com/jobs/836796133-devops-engineer"
+}
