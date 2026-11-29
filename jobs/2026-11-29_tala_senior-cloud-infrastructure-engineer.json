@@ -1,0 +1,21 @@
+{
+  "role": "Sr Cloud Infra Engineer",
+  "role_slug": "senior-cloud-infrastructure-engineer",
+  "level_slug": "senior",
+  "company": "Tala",
+  "experience": "6–7 Years",
+  "experience_note": "Public cloud infra + IaC",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Full-time · Remote-first",
+  "city": "Remote India",
+  "location_note": "Bangalore hub · Remote",
+  "openings": "Hiring now",
+  "openings_note": "Full-time role",
+  "skills": ["AWS", "Terraform", "Ansible", "Kubernetes", "Docker", "ArgoCD", "Jenkins", "GitHub Actions", "Datadog"],
+  "eligibility": "6–7 yrs deploying & automating public cloud infra with IaC, tech-lead on CI/CD, prod Docker/K8s, on-call & alerting.",
+  "source": "JoinDevOps",
+  "posted": "29 Nov 2026",
+  "role_art": "cloud",
+  "apply_url": "https://jobs.joindevops.com/jobs/836962159-senior-cloud-infrastructure-engineer"
+}
