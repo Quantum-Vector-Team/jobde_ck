@@ -20,8 +20,12 @@ jobs:
             echo "::warning::GH_SECRETS_PAT not set — skipping Threads refresh (token expires in ~60 days)"
             exit 0
           fi
-          resp=$(curl -sf "https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=${THREADS_ACCESS_TOKEN}") \
-            || { echo "::error::Threads token refresh failed — regenerate it (docs/DIRECT-POSTING.md)"; exit 1; }
+          # Meta only refreshes tokens that are >= 24h old, so a brand-new token just warns here;
+          # the "Check tokens" step below is what fails if the token is actually invalid.
+          if ! resp=$(curl -sf "https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=${THREADS_ACCESS_TOKEN}"); then
+            echo "::warning::Threads token not refreshed (normal if it is < 24h old). If this repeats for a week, regenerate it."
+            exit 0
+          fi
           new=$(echo "$resp" | jq -r .access_token)
           days=$(( $(echo "$resp" | jq -r .expires_in) / 86400 ))
           echo "::add-mask::$new"
