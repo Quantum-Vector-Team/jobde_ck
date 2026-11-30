@@ -1,0 +1,21 @@
+{
+  "role": "Sr Cloud Infra Engineer",
+  "role_slug": "senior-cloud-infrastructure-engineer",
+  "level_slug": "senior",
+  "company": "SITA",
+  "experience": "6+ Years",
+  "experience_note": "Cloud platform engineering",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Full-time · Hybrid",
+  "city": "Bengaluru",
+  "location_note": "Hybrid · WFH up to 2 days/wk",
+  "openings": "Hiring now",
+  "openings_note": "Full-time role",
+  "skills": ["Azure", "Terraform", "Azure DevOps", "AKS", "Kubernetes", "Helm", "Docker", "PowerShell", "Bash"],
+  "eligibility": "6+ yrs cloud platform engineering on Azure: networking, AKS, Terraform IaC, multi-stage YAML CI/CD; CS degree or equivalent.",
+  "source": "JoinDevOps",
+  "posted": "29 Nov 2026",
+  "role_art": "cloud",
+  "apply_url": "https://jobs.joindevops.com/jobs/802891602-senior-cloud-infrastructure-engineer"
+}
