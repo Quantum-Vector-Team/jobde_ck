@@ -1,0 +1,21 @@
+{
+  "role": "AWS Cloud DevOps Lead",
+  "role_slug": "aws-cloud-devops-lead",
+  "level_slug": "lead",
+  "company": "Relevance Lab",
+  "experience": "9–12 Years",
+  "experience_note": "3–4 yrs relevant AWS",
+  "salary": "₹30–35 LPA",
+  "employment_type": "Full-time",
+  "work_mode": "Full-time · Remote",
+  "city": "Remote",
+  "location_note": "Bengaluru, IN listing",
+  "openings": "1",
+  "openings_note": "Notice: immediate–15 days",
+  "skills": ["AWS", "Terraform", "AWS Cognito", "CI/CD", "GitHub", "IAM", "Networking", "Monitoring"],
+  "eligibility": "Hands-on AWS infra engineering & ownership of production deployments; Cognito setup; 15-day training in Ahmedabad office.",
+  "source": "JoinDevOps",
+  "posted": "30 Nov 2026",
+  "role_art": "cloud",
+  "apply_url": "https://jobs.joindevops.com/jobs/839025865-aws-cloud-devops-lead"
+}
