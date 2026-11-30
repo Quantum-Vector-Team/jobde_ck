@@ -75,3 +75,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-11-28 17:58 IST | Deloitte | DevOps Engineer (Bengaluru) | https://jobs.joindevops.com/jobs/834277553-devops-engineer | 18126274850281828 | 17910818655598498
 - 2026-11-29 08:59 IST | Shopalyst | DevOps Engineer (Thiruvananthapuram) | https://jobs.joindevops.com/jobs/836796133-devops-engineer | 17971798041226365 | 18202270210390570
 - 2026-11-29 17:58 IST | Tala | Senior Cloud Infrastructure Engineer (Remote, India) | https://jobs.joindevops.com/jobs/836962159-senior-cloud-infrastructure-engineer | 18102388325108556 | 18122717294044615
+- 2026-11-30 08:59 IST | SITA | Senior Cloud Infrastructure Engineer (Bengaluru) | https://jobs.joindevops.com/jobs/802891602-senior-cloud-infrastructure-engineer | 17886837297628594 | 18017177348971229
