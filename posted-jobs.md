@@ -37,7 +37,6 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-11-23 18:02 IST | LSEG | Senior Linux DevOps Engineer - PCAP (Mumbai) | https://jobs.joindevops.com/jobs/820814112-senior-linux-devops-engineer-pcap | 18150053035499146 | 18131629189798947
 - 2026-11-24 08:57 IST | ServiceNow | Senior DevOps Engineer - Flow (Bengaluru) | https://jobs.joindevops.com/jobs/823817340-senior-devops-engineer-flow | 18118302701040545 | 18132589040478055
 - 2026-11-24 17:59 IST | Acuity Analytics | Senior Associate - DevOps Engineer (Gurugram) | https://jobs.joindevops.com/jobs/823784391-senior-associate-devops-engineer | 17960352894305484 | 18133063886484435
-- 2026-11-30 17:58 IST | Relevance Lab | AWS Cloud DevOps Lead (Remote, India) | https://jobs.joindevops.com/jobs/839025865-aws-cloud-devops-lead | 17908798620353865 | 17881056384650726
 
 ## Earlier posts (manual / pre-automation)
 - 2026-11-02 | Reizend Private Limited | Junior DevOps Engineer | Naukri listing (posted manually)
@@ -77,3 +76,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-11-29 08:59 IST | Shopalyst | DevOps Engineer (Thiruvananthapuram) | https://jobs.joindevops.com/jobs/836796133-devops-engineer | 17971798041226365 | 18202270210390570
 - 2026-11-29 17:58 IST | Tala | Senior Cloud Infrastructure Engineer (Remote, India) | https://jobs.joindevops.com/jobs/836962159-senior-cloud-infrastructure-engineer | 18102388325108556 | 18122717294044615
 - 2026-11-30 08:59 IST | SITA | Senior Cloud Infrastructure Engineer (Bengaluru) | https://jobs.joindevops.com/jobs/802891602-senior-cloud-infrastructure-engineer | 17886837297628594 | 18017177348971229
+- 2026-11-30 17:58 IST | Relevance Lab | AWS Cloud DevOps Lead (Remote, India) | https://jobs.joindevops.com/jobs/839025865-aws-cloud-devops-lead | 17908798620353865 | 17881056384650726
