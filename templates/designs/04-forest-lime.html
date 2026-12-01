@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&amp;family=DM+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+.mono{font-family:'DM Mono',monospace}
+.card{background:rgba(9,46,34,0.92);border:1.5px solid #2F6B52;border-left:8px solid #C6F432;border-radius:18px;padding:16px 22px;display:flex;flex-direction:column;gap:4px}
+.lbl{font-family:'DM Mono',monospace;font-size:17px;font-weight:500;color:#9FE3BF;letter-spacing:2.5px;text-transform:uppercase}
+.val{font-size:34px;font-weight:700;color:#F4FFF0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.val.salary{color:#C6F432}
+.note{font-size:19px;color:#BFD9CB}
+.chip{font-family:'Outfit',sans-serif;font-size:20px;font-weight:600;color:#0B3B2A;background:#E6FBD0;border:2px solid #C6F432;border-radius:999px;padding:7px 18px}
+</style>
+</head>
+<body>
+<div style="width:1080px;height:1080px;box-sizing:border-box;padding:40px 64px 48px;background:radial-gradient(circle at 92% 6%,rgba(198,244,50,0.22) 0,rgba(198,244,50,0) 34%),radial-gradient(circle at 0% 100%,rgba(46,180,120,0.25) 0,rgba(46,180,120,0) 40%),linear-gradient(160deg,#0E3B2C 0%,#072519 100%);color:#F4FFF0;font-family:'Outfit',system-ui,sans-serif;display:flex;flex-direction:column;gap:26px;overflow:hidden;position:relative;isolation:isolate">
+<svg aria-hidden="true" style="position:absolute;right:-60px;top:120px;z-index:-1;opacity:0.10" width="420" height="420" viewBox="0 0 420 420" fill="none" stroke="#C6F432" stroke-width="2"><circle cx="210" cy="210" r="200"/><circle cx="210" cy="210" r="150"/><circle cx="210" cy="210" r="100"/><circle cx="210" cy="210" r="50"/></svg>
+
+<div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #2F6B52;padding-bottom:18px">
+  <div style="display:flex;align-items:center;gap:22px">
+    {{LOGO}}
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <div class="mono" style="font-size:21px;color:#9FE3BF;letter-spacing:1px">fresh drop · {{LEVEL_SLUG}} role</div>
+    </div>
+  </div>
+  <div style="font-size:19px;font-weight:800;color:#0B3B2A;background:#C6F432;border-radius:999px;padding:9px 20px;letter-spacing:1.5px">NOW HIRING</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:12px">
+  <h1 style="margin:0;font-size:{{ROLE_SIZE}}px;line-height:1.02;font-weight:800;letter-spacing:-1.5px;color:#FFFFFF">{{ROLE}}</h1>
+  <div style="position:relative;padding-right:90px;font-size:34px;font-weight:500;color:#C6F432">{{COMPANY_LOGO}}{{COMPANY}}{{ROLE_ART}}</div>
+</div>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+  <div class="card"><div class="lbl">Experience</div><div class="val">{{EXPERIENCE}}</div><div class="note">{{EXPERIENCE_NOTE}}</div></div>
+  {{SALARY_CARD}}
+  <div class="card"><div class="lbl">Location</div><div class="val">{{CITY}}</div><div class="note">{{LOCATION_NOTE}}</div></div>
+  {{FOURTH_CARD}}
+</div>
+
+<div style="display:flex;flex-direction:column;gap:12px">
+  <div class="lbl">Tech stack</div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px">{{CHIPS}}</div>
+</div>
+
+<div style="font-size:22px;line-height:1.45;color:#BFD9CB"><span style="color:#C6F432;font-weight:700">Eligible:</span> {{ELIGIBILITY}}</div>
+
+<div style="margin-top:auto;background:linear-gradient(90deg,#C6F432,#7FE08A);border-radius:999px;padding:18px 22px 18px 38px;display:flex;justify-content:space-between;align-items:center">
+  <div style="display:flex;flex-direction:column;gap:2px">
+    <div style="font-size:30px;font-weight:800;color:#072519">Apply now · Link in description</div>
+    <div style="font-size:19px;font-weight:500;color:#1E4A36">Listed on {{SOURCE}} · Posted {{POSTED}}</div>
+  </div>
+  <div style="width:64px;height:64px;border-radius:999px;background:#072519;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#C6F432" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></div>
+</div>
+
+</div>
+</body>
+</html>

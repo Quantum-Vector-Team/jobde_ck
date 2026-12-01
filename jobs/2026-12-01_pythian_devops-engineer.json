@@ -1,0 +1,21 @@
+{
+  "role": "DevOps Engineer",
+  "role_slug": "devops-engineer",
+  "level_slug": "senior",
+  "company": "Pythian",
+  "experience": "5+ Years",
+  "experience_note": "AWS + Terraform in production",
+  "salary": "Not disclosed",
+  "employment_type": "Remote role",
+  "work_mode": "Work from anywhere in India",
+  "city": "Remote, India",
+  "location_note": "Hiring remotely in India",
+  "openings": "Hiring now",
+  "openings_note": "Listed yesterday",
+  "skills": ["AWS", "Terraform", "GitLab", "GitHub", "Python", "Go", "Docker", "Vault", "MySQL"],
+  "eligibility": "5+ yrs AWS & Terraform in production; RDS/Aurora ops (backup, replication, DR); must clear a background check.",
+  "source": "Built In",
+  "posted": "30 Nov 2026",
+  "role_art": "cloud",
+  "apply_url": "https://builtin.com/job/devops-engineer/12196159"
+}
