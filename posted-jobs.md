@@ -77,3 +77,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-11-29 17:58 IST | Tala | Senior Cloud Infrastructure Engineer (Remote, India) | https://jobs.joindevops.com/jobs/836962159-senior-cloud-infrastructure-engineer | 18102388325108556 | 18122717294044615
 - 2026-11-30 08:59 IST | SITA | Senior Cloud Infrastructure Engineer (Bengaluru) | https://jobs.joindevops.com/jobs/802891602-senior-cloud-infrastructure-engineer | 17886837297628594 | 18017177348971229
 - 2026-11-30 17:58 IST | Relevance Lab | AWS Cloud DevOps Lead (Remote, India) | https://jobs.joindevops.com/jobs/839025865-aws-cloud-devops-lead | 17908798620353865 | 17881056384650726
+- 2026-12-01 08:59 IST | Pythian | DevOps Engineer (Remote, India) | https://builtin.com/job/devops-engineer/12196159 | 18000085515020259 | 18417901675092335
