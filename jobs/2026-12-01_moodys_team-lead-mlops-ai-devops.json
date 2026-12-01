@@ -1,0 +1,31 @@
+{
+  "role": "Team Lead – MLOps / AI DevOps",
+  "role_slug": "team-lead-mlops-ai-devops",
+  "level_slug": "lead",
+  "company": "Moody's Corporation",
+  "experience": "7+ Years",
+  "experience_note": "Large-scale ML & GenAI deployments",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Moody's Ratings AI Analytics",
+  "city": "Bengaluru",
+  "location_note": "Karnataka, India",
+  "openings": "Hiring now",
+  "openings_note": "Team lead role",
+  "skills": [
+    "AWS",
+    "IaC",
+    "CI/CD",
+    "Containers",
+    "Orchestration",
+    "MLOps",
+    "GenAI",
+    "Model Monitoring",
+    "Cost Optimization"
+  ],
+  "eligibility": "7+ yrs deploying large-scale ML/GenAI on AWS; IaC, CI/CD & containers; leads MLOps team. AWS cert listed.",
+  "source": "JoinDevOps",
+  "posted": "30 Nov 2026",
+  "role_art": "mlops",
+  "apply_url": "https://jobs.joindevops.com/jobs/838251650-team-lead-mlops-ai-devops-aws"
+}
