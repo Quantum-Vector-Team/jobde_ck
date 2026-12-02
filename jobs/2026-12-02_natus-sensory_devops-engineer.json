@@ -1,0 +1,30 @@
+{
+  "role": "DevOps Engineer",
+  "role_slug": "devops-engineer",
+  "level_slug": "senior",
+  "company": "Natus Sensory",
+  "experience": "6+ Years",
+  "experience_note": "DevOps / Build & Release / CI-CD",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Remote start → office",
+  "city": "Bengaluru",
+  "location_note": "Starts WFH, then on-site",
+  "openings": "Hiring now",
+  "openings_note": "Senior level role",
+  "skills": [
+    "Azure",
+    "Azure DevOps",
+    "Jenkins",
+    "GitHub",
+    "PowerShell",
+    "Bash",
+    "Python",
+    "SQL Server",
+    "DevSecOps"
+  ],
+  "eligibility": "B.E./B.Tech/MCA in CS/IT or related; 6+ yrs in DevOps, build & release, CI/CD or cloud infra.",
+  "source": "Built In",
+  "posted": "1 Dec 2026",
+  "apply_url": "https://builtin.com/job/devops-engineer/12205180"
+}
