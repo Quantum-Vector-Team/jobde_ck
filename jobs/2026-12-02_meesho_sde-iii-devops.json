@@ -1,0 +1,30 @@
+{
+  "role": "SDE III – DevOps",
+  "role_slug": "sde-iii-devops",
+  "level_slug": "senior",
+  "company": "Meesho",
+  "experience": "4–7 Years",
+  "experience_note": "Hands-on DevOps / Infra engineering",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Infra & Cloud Platform",
+  "city": "Bengaluru",
+  "location_note": "Karnataka, India",
+  "openings": "Hiring now",
+  "openings_note": "Senior DevOps role",
+  "skills": [
+    "Kubernetes",
+    "Docker",
+    "Terraform",
+    "Ansible",
+    "EKS / GKE",
+    "Python",
+    "Go",
+    "Linux",
+    "Monitoring"
+  ],
+  "eligibility": "Bachelor's/Master's in CS; 4–7 yrs hands-on DevOps/Infra; IaC for cloud, K8s, scripting in Python/Shell/Go, cloud security.",
+  "source": "JoinDevOps",
+  "posted": "1 Dec 2026",
+  "apply_url": "https://jobs.joindevops.com/jobs/843906365-software-development-engineer-iii-devops"
+}
