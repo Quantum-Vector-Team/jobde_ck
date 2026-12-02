@@ -80,3 +80,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-01 08:59 IST | Pythian | DevOps Engineer (Remote, India) | https://builtin.com/job/devops-engineer/12196159 | 18000085515020259 | 18417901675092335
 - 2026-12-01 18:00 IST | Moody's Corporation | Team Lead - MLOps / AI DevOps (AWS) (Bengaluru) | https://jobs.joindevops.com/jobs/838251650-team-lead-mlops-ai-devops-aws | 18107735669377216 | 17929527687203331
 - 2026-12-02 08:59 IST | Meesho | Software Development Engineer III DevOps (Bengaluru) | https://jobs.joindevops.com/jobs/843906365-software-development-engineer-iii-devops | 18148533085513151 | 18364236115223665
+- 2026-12-02 18:01 IST | Natus Sensory | DevOps Engineer (Bengaluru) | https://builtin.com/job/devops-engineer/12205180 | 18104096864430067 | 18108612653456611
