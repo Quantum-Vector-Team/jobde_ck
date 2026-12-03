@@ -1,0 +1,29 @@
+{
+  "role": "SRE / AWS DevOps Engineer",
+  "role_slug": "sre-aws-devops-terraform-engineer",
+  "level_slug": "senior",
+  "company": "Infosys",
+  "experience": "5+ Years",
+  "experience_note": "DevOps / SRE experience (preferred)",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "SRE & Cloud Platform",
+  "city": "Hyderabad",
+  "location_note": "Telangana, India",
+  "openings": "Hiring now",
+  "openings_note": "SRE / DevOps role",
+  "skills": [
+    "AWS",
+    "Terraform",
+    "EKS / ECS",
+    "GitHub Actions",
+    "GitLab CI/CD",
+    "Jenkins",
+    "CloudWatch",
+    "Observability"
+  ],
+  "eligibility": "5+ yrs DevOps/SRE; AWS (Lambda, ECS/EKS, IAM), Terraform, CI/CD, monitoring & alerting, incident management, secrets mgmt.",
+  "source": "JoinDevOps",
+  "posted": "3 Dec 2026",
+  "apply_url": "https://jobs.joindevops.com/jobs/847047044-sre-aws-devops-terraform-engineer"
+}
