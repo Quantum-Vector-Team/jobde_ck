@@ -1,0 +1,20 @@
+{
+  "role": "Cloud & DevOps Engineer",
+  "role_slug": "cloud-devops-engineer",
+  "level_slug": "senior",
+  "company": "Cerebras",
+  "experience": "5+ Years",
+  "experience_note": "Cloud / DevOps / Infra experience",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Cloud & On-prem",
+  "city": "Bengaluru",
+  "location_note": "Karnataka, India",
+  "openings": "Hiring now",
+  "openings_note": "Cloud & DevOps role",
+  "skills": ["AWS", "Terraform", "Ansible", "Packer", "Python", "Go", "Jenkins", "GitHub Actions", "Grafana"],
+  "eligibility": "5+ yrs cloud/DevOps/infra; hands-on AWS (VPC, EC2, IAM), IaC automation, Python or Go scripting, Linux (RHEL).",
+  "source": "JoinDevOps",
+  "posted": "3 Dec 2026",
+  "apply_url": "https://jobs.joindevops.com/jobs/847047047-cloud-devops-engineer"
+}
