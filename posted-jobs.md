@@ -83,3 +83,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-02 18:01 IST | Natus Sensory | DevOps Engineer (Bengaluru) | https://builtin.com/job/devops-engineer/12205180 | 18104096864430067 | 18108612653456611
 - 2026-12-03 08:58 IST | Infosys | SRE / AWS / DevOps / Terraform Engineer (Hyderabad) | https://jobs.joindevops.com/jobs/847047044-sre-aws-devops-terraform-engineer | 18113643745927522 | 18359120452270218
 - 2026-12-03 17:59 IST | Cerebras | Cloud & DevOps Engineer (Bengaluru) | https://jobs.joindevops.com/jobs/847047047-cloud-devops-engineer | 18418495822087542 | 18138062890784883
+- 2026-12-04 08:58 IST | BOLD | Senior Engineer, DevOps (AWS Automation) (Noida) | https://jobs.joindevops.com/jobs/849866560-senior-engineer-devops-aws-automation | 17872756539659732 | 18003402486030020
