@@ -1,0 +1,20 @@
+{
+  "role": "Senior Engineer, DevOps (AWS)",
+  "role_slug": "senior-engineer-devops-aws-automation",
+  "level_slug": "senior",
+  "company": "BOLD",
+  "experience": "4.5+ Years",
+  "experience_note": "AWS / DevOps production experience",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "AWS Automation",
+  "city": "Noida",
+  "location_note": "Uttar Pradesh, India",
+  "openings": "Hiring now",
+  "openings_note": "Senior DevOps role",
+  "skills": ["AWS", "Terraform", "Kubernetes", "Jenkins", "GitHub Actions", "Python", "Prometheus", "Grafana", "Splunk"],
+  "eligibility": "4.5+ yrs AWS/DevOps in production; CI/CD (Jenkins, Spinnaker), Terraform/CloudFormation, EKS/ECS, scripting, 24x7 on-call.",
+  "source": "JoinDevOps",
+  "posted": "4 Dec 2026",
+  "apply_url": "https://jobs.joindevops.com/jobs/849866560-senior-engineer-devops-aws-automation"
+}
