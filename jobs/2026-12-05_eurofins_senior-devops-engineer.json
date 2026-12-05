@@ -1,0 +1,20 @@
+{
+  "role": "Senior DevOps Engineer",
+  "role_slug": "senior-devops-engineer",
+  "level_slug": "senior",
+  "company": "Eurofins",
+  "experience": "5–10 Years",
+  "experience_note": "DevOps / Cloud / Platform Eng.",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Azure · AKS",
+  "city": "Bengaluru",
+  "location_note": "Karnataka, India",
+  "openings": "Hiring now",
+  "openings_note": "Senior DevOps role",
+  "skills": ["Azure", "Kubernetes", "Terraform", "Azure DevOps", "Docker", "Git", "GitOps", "Octopus Deploy", "Artifactory"],
+  "eligibility": "5–10 yrs DevOps/Cloud/Platform; Azure + AKS, Terraform IaC, GitOps, Azure DevOps/Octopus CI/CD, Entra ID/OAuth, observability.",
+  "source": "JoinDevOps",
+  "posted": "4 Dec 2026",
+  "apply_url": "https://jobs.joindevops.com/jobs/851702123-senior-devops-engineer"
+}
