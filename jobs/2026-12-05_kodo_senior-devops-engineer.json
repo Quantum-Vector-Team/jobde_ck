@@ -1,0 +1,20 @@
+{
+  "role": "Senior DevOps Engineer",
+  "role_slug": "senior-devops-engineer",
+  "level_slug": "senior",
+  "company": "Kodo",
+  "experience": "5+ Years",
+  "experience_note": "DevOps / SRE on large-scale Linux",
+  "salary": "₹20–35 LPA",
+  "employment_type": "Full-time",
+  "work_mode": "AWS · EKS",
+  "city": "Mumbai",
+  "location_note": "or Pune, India",
+  "openings": "Hiring now",
+  "openings_note": "Senior DevOps role",
+  "skills": ["AWS", "Terraform", "Kubernetes", "Helm", "ArgoCD", "Jenkins", "GitHub Actions", "Python", "Prometheus"],
+  "eligibility": "5+ yrs DevOps/SRE; AWS (EC2, EKS, VPC, IAM, RDS), modular Terraform IaC, K8s + Helm, Jenkins/GitHub Actions CI/CD, Bash/Python.",
+  "source": "JoinDevOps",
+  "posted": "5 Dec 2026",
+  "apply_url": "https://jobs.joindevops.com/jobs/851702121-senior-devops-engineer"
+}
