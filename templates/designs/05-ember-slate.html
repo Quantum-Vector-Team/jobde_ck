@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
+<style>
+body{margin:0}
+.mono{font-family:'IBM Plex Mono',monospace}
+.card{background:#24262E;border:2px solid #3A3D48;border-top:6px solid #FF7A45;border-radius:10px;padding:16px 22px;display:flex;flex-direction:column;gap:4px;box-shadow:6px 6px 0 #0E0F13}
+.lbl{font-family:'IBM Plex Mono',monospace;font-size:17px;font-weight:600;color:#FFB08A;letter-spacing:2.5px;text-transform:uppercase}
+.val{font-size:34px;font-weight:700;color:#FFF6EE;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.val.salary{color:#FFC94D}
+.note{font-size:19px;color:#C9C4BE}
+.chip{font-family:'Sora',sans-serif;font-size:20px;font-weight:600;color:#FFE7D9;background:#2C2420;border:2px solid #FF7A45;border-radius:8px;padding:7px 16px}
+</style>
+</head>
+<body>
+<div style="width:1080px;height:1080px;box-sizing:border-box;padding:40px 64px 48px;background:repeating-linear-gradient(135deg,rgba(255,122,69,0.045) 0 2px,transparent 2px 26px),radial-gradient(circle at 100% 0%,rgba(255,122,69,0.30) 0,rgba(255,122,69,0) 38%),radial-gradient(circle at 0% 100%,rgba(255,201,77,0.16) 0,rgba(255,201,77,0) 40%),linear-gradient(180deg,#1A1B21 0%,#121318 100%);color:#FFF6EE;font-family:'Sora',system-ui,sans-serif;display:flex;flex-direction:column;gap:26px;overflow:hidden;position:relative;isolation:isolate">
+<svg aria-hidden="true" style="position:absolute;right:-40px;top:150px;z-index:-1;opacity:0.10" width="380" height="380" viewBox="0 0 380 380" fill="none" stroke="#FF7A45" stroke-width="3"><path d="M20 360 L190 30 L360 360 Z"/><path d="M80 360 L190 145 L300 360 Z"/><path d="M140 360 L190 262 L240 360 Z"/></svg>
+
+<div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2px dashed #4A4D58;padding-bottom:18px">
+  <div style="display:flex;align-items:center;gap:22px">
+    {{LOGO}}
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <div class="mono" style="font-size:21px;color:#FFB08A;letter-spacing:1px">// hot opening · {{LEVEL_SLUG}}</div>
+    </div>
+  </div>
+  <div style="font-size:19px;font-weight:800;color:#1A1B21;background:#FFC94D;border-radius:6px;padding:9px 20px;letter-spacing:1.5px;box-shadow:4px 4px 0 #FF7A45">JOB ALERT</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:12px">
+  <h1 style="margin:0;font-size:{{ROLE_SIZE}}px;line-height:1.02;font-weight:800;letter-spacing:-1.5px;color:#FFFFFF">{{ROLE}}</h1>
+  <div style="position:relative;padding-right:90px;font-size:34px;font-weight:600;color:#FF9A6B">{{COMPANY_LOGO}}{{COMPANY}}{{ROLE_ART}}</div>
+</div>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+  <div class="card"><div class="lbl">Experience</div><div class="val">{{EXPERIENCE}}</div><div class="note">{{EXPERIENCE_NOTE}}</div></div>
+  {{SALARY_CARD}}
+  <div class="card"><div class="lbl">Location</div><div class="val">{{CITY}}</div><div class="note">{{LOCATION_NOTE}}</div></div>
+  {{FOURTH_CARD}}
+</div>
+
+<div style="display:flex;flex-direction:column;gap:12px">
+  <div class="lbl">Tech stack</div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px">{{CHIPS}}</div>
+</div>
+
+<div style="font-size:22px;line-height:1.45;color:#C9C4BE"><span style="color:#FFC94D;font-weight:700">Eligible:</span> {{ELIGIBILITY}}</div>
+
+<div style="margin-top:auto;background:#FF7A45;border:3px solid #FFC94D;border-radius:12px;padding:18px 22px 18px 34px;display:flex;justify-content:space-between;align-items:center;box-shadow:8px 8px 0 #0A0B0E">
+  <div style="display:flex;flex-direction:column;gap:2px">
+    <div style="font-size:30px;font-weight:800;color:#1A1B21">Apply now · Link in description</div>
+    <div style="font-size:19px;font-weight:600;color:#3A1A0C">Listed on {{SOURCE}} · Posted {{POSTED}}</div>
+  </div>
+  <div style="width:64px;height:64px;border-radius:10px;background:#1A1B21;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FFC94D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></div>
+</div>
+
+</div>
+</body>
+</html>

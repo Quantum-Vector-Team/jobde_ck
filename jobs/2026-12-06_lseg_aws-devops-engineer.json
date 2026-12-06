@@ -1,0 +1,20 @@
+{
+  "role": "AWS DevOps Engineer",
+  "role_slug": "aws-devops-engineer",
+  "level_slug": "senior-associate",
+  "company": "LSEG",
+  "experience": "5–10 Years",
+  "experience_note": "DevOps / Platform / Infra Eng.",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "AWS · Kubernetes",
+  "city": "Bengaluru",
+  "location_note": "Karnataka, India",
+  "openings": "Hiring now",
+  "openings_note": "Senior Associate role",
+  "skills": ["AWS", "Terraform", "Kubernetes", "Jenkins", "GitHub Actions", "Python", "Bash", "Linux", "Git"],
+  "eligibility": "5–10 yrs DevOps/platform/infra; AWS or Azure, Terraform/CloudFormation IaC, CI/CD, Python/Bash, Kubernetes (EKS a plus), Linux.",
+  "source": "JoinDevOps",
+  "posted": "6 Dec 2026",
+  "apply_url": "https://jobs.joindevops.com/jobs/852235037-aws-devops-engineer"
+}
