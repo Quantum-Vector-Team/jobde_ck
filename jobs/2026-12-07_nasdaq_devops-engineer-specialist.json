@@ -1,0 +1,20 @@
+{
+  "role": "DevOps Engineer - Specialist",
+  "role_slug": "devops",
+  "level_slug": "specialist",
+  "company": "Nasdaq",
+  "experience": "5+ Years",
+  "experience_note": "As a DevOps engineer",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Permanent role",
+  "city": "Mumbai",
+  "location_note": "Mumbai tech center",
+  "openings": "Hiring now",
+  "openings_note": "Apply early",
+  "skills": ["AWS", "Terraform", "CI/CD", "Docker", "Kubernetes", "Python", "Java", "Bash", "Linux"],
+  "eligibility": "5+ yrs as a DevOps engineer; degree in CS, Information Systems or related, or equivalent work experience.",
+  "source": "JoinDevOps",
+  "posted": "7 Dec 2026",
+  "apply_url": "https://jobs.joindevops.com/jobs/852844724-devops-engineer-specialist"
+}
