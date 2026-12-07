@@ -1,0 +1,21 @@
+{
+  "role": "Compute Platform Ops Engineer",
+  "role_slug": "platform",
+  "level_slug": "engineer",
+  "company": "FactSet",
+  "experience": "3+ Years",
+  "experience_note": "Professional software engineering",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Permanent role",
+  "city": "Hyderabad",
+  "location_note": "Team based in Hyderabad",
+  "openings": "Hiring now",
+  "openings_note": "Apply early",
+  "skills": ["Kubernetes", "Containers", "Terraform", "OpenTofu", "AWS", "GCP", "Crossplane", "Incident Mgmt", "Release Mgmt"],
+  "eligibility": "3+ yrs professional software engineering; Bachelor's in Computer Engineering or equivalent professional experience.",
+  "source": "JoinDevOps",
+  "posted": "7 Dec 2026",
+  "apply_url": "https://jobs.joindevops.com/jobs/852698104-compute-platform-ops-engineer",
+  "role_art": "containers"
+}
