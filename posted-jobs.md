@@ -87,3 +87,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-05 08:58 IST | Kodo | Senior DevOps Engineer (Mumbai) | https://jobs.joindevops.com/jobs/851702121-senior-devops-engineer | 17888463018626175 | 18480616771187569
 - 2026-12-05 17:58 IST | Eurofins | Senior DevOps Engineer (Bengaluru) | https://jobs.joindevops.com/jobs/851702123-senior-devops-engineer | 18106990499374091 | 18224279956347228
 - 2026-12-06 08:58 IST | LSEG | AWS DevOps Engineer (Bengaluru) | https://jobs.joindevops.com/jobs/852235037-aws-devops-engineer | 18110389964343941 | 18135091693829124
+- 2026-12-07 08:58 IST | Nasdaq | DevOps Engineer - Specialist (Mumbai) | https://jobs.joindevops.com/jobs/852844724-devops-engineer-specialist | 18117664457143968 | 18123594580760429
