@@ -1,0 +1,20 @@
+{
+  "role": "DevOps Lead Engineer",
+  "role_slug": "devops",
+  "level_slug": "lead",
+  "company": "Qualcomm",
+  "experience": "6+ Years",
+  "experience_note": "DevOps / SRE / Platform",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Permanent role",
+  "city": "Bengaluru",
+  "location_note": "Qualcomm India",
+  "openings": "Hiring now",
+  "openings_note": "Apply early",
+  "skills": ["Kubernetes", "Docker", "Helm", "Jenkins", "GitHub Actions", "Terraform", "Python", "Prometheus", "Grafana"],
+  "eligibility": "6+ yrs in DevOps, SRE, platform or release engineering; production Kubernetes, CI/CD and IaC skills; degree.",
+  "source": "JoinDevOps",
+  "posted": "8 Dec 2026",
+  "apply_url": "https://jobs.joindevops.com/jobs/854197897-devops-lead-engineer"
+}
