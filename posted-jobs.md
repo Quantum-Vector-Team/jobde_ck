@@ -90,3 +90,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-07 08:58 IST | Nasdaq | DevOps Engineer - Specialist (Mumbai) | https://jobs.joindevops.com/jobs/852844724-devops-engineer-specialist | 18117664457143968 | 18123594580760429
 - 2026-12-07 17:58 IST | FactSet | Compute Platform Ops Engineer (Hyderabad) | https://jobs.joindevops.com/jobs/852698104-compute-platform-ops-engineer | 18102101795390607 | 18375172309243886
 - 2026-12-08 08:58 IST | Qualcomm | DevOps Lead Engineer (Bengaluru) | https://jobs.joindevops.com/jobs/854197897-devops-lead-engineer | 18111053693255963 | 18204845827383991
+- 2026-12-08 17:58 IST | HARMAN India | Software Engineer - DevOps (Bengaluru) | https://jobs.joindevops.com/jobs/854328764-software-engineer-devops | 18135178399794922 | 18141827846495150
