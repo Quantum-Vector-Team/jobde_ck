@@ -1,0 +1,20 @@
+{
+  "role": "Senior DevOps Engineer",
+  "role_slug": "devops",
+  "level_slug": "senior",
+  "company": "TTEC Digital",
+  "experience": "7+ Years",
+  "experience_note": "DevOps / Platform",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Fully remote",
+  "city": "Hyderabad",
+  "location_note": "Fully remote",
+  "openings": "Hiring now",
+  "openings_note": "Apply early",
+  "skills": ["GCP", "GKE", "Kubernetes", "Terraform", "Go", "Python", "GitOps", "CI/CD", "Multi-cloud"],
+  "eligibility": "7+ yrs DevOps/platform; deep GCP + multi-cloud in production; Terraform IaC; Go or Python tooling; GitOps & canary deploys.",
+  "source": "JoinDevOps",
+  "posted": "9 Dec 2026",
+  "apply_url": "https://jobs.joindevops.com/jobs/856087491-senior-devops-engineer"
+}
