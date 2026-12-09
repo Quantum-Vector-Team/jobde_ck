@@ -1,0 +1,20 @@
+{
+  "role": "Cloud DevOps Engineer",
+  "role_slug": "cloud-devops",
+  "level_slug": "mid-senior",
+  "company": "OneSpan",
+  "experience": "5–7 Years",
+  "experience_note": "CloudOps / DevOps / Platform",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Permanent role",
+  "city": "Noida",
+  "location_note": "OneSpan India",
+  "openings": "Hiring now",
+  "openings_note": "Apply early",
+  "skills": ["AWS", "Amazon EKS", "Terraform", "GitLab CI", "Argo CD", "Istio", "CloudFormation", "Python", "Go"],
+  "eligibility": "5–7 yrs in CloudOps/DevOps/platform roles; production EKS + IaC; CS/Engg degree or equivalent. CKA or AWS SAA a plus.",
+  "source": "JoinDevOps",
+  "posted": "9 Dec 2026",
+  "apply_url": "https://jobs.joindevops.com/jobs/856325010-cloud-devops-engineer"
+}
