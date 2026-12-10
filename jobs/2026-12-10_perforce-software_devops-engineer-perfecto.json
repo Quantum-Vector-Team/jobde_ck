@@ -1,0 +1,20 @@
+{
+  "role": "DevOps Engineer - Perfecto",
+  "role_slug": "devops",
+  "level_slug": "mid",
+  "company": "Perforce Software",
+  "experience": "3+ Years",
+  "experience_note": "DevOps / Cloud Operations",
+  "salary": "Not disclosed",
+  "employment_type": "See job post",
+  "work_mode": "Hybrid",
+  "city": "Pune",
+  "location_note": "Hybrid · Yerwada",
+  "openings": "Hiring now",
+  "openings_note": "Apply early",
+  "skills": ["AWS", "GCP", "Puppet", "Terraform", "Docker", "Kubernetes", "Jenkins", "Argo CD", "Grafana"],
+  "eligibility": "3+ yrs in DevOps / Cloud Operations; AWS or GCP, Puppet, IaC, containers, CI/CD. Linux/macOS fleet experience preferred.",
+  "source": "Built In Pune",
+  "posted": "10 Dec 2026",
+  "apply_url": "https://builtinpune.in/job/devops-engineer-perfecto-macos-puppet/13097154"
+}
