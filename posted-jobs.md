@@ -93,3 +93,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-08 17:58 IST | HARMAN India | Software Engineer - DevOps (Bengaluru) | https://jobs.joindevops.com/jobs/854328764-software-engineer-devops | 18135178399794922 | 18141827846495150
 - 2026-12-09 08:58 IST | OneSpan | Cloud DevOps Engineer (Noida) | https://jobs.joindevops.com/jobs/856325010-cloud-devops-engineer | 17968522332241193 | 18008531865043485
 - 2026-12-09 17:58 IST | TTEC Digital | Senior DevOps Engineer (Hyderabad, Remote) | https://jobs.joindevops.com/jobs/856087491-senior-devops-engineer | 18086763179345051 | 18163050586446500
+- 2026-12-10 08:58 IST | Keyloop | Senior DevOps Engineer (Hyderabad) | https://jobs.joindevops.com/jobs/859535398-sr-devops-engineer | 18475784428138639 | 18123058943005185
