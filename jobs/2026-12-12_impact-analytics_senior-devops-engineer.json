@@ -1,0 +1,20 @@
+{
+  "role": "Senior DevOps Engineer",
+  "role_slug": "devops",
+  "level_slug": "senior",
+  "company": "Impact Analytics",
+  "experience": "5–8 Years",
+  "experience_note": "DevOps or similar role",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "See job post",
+  "city": "Bengaluru",
+  "location_note": "Karnataka, India",
+  "openings": "Hiring now",
+  "openings_note": "Apply via JoinDevOps",
+  "skills": ["GCP", "AWS", "Terraform", "Ansible", "Docker", "Kubernetes", "Jenkins", "GitLab CI"],
+  "eligibility": "Bachelor's in CS/Engg or equiv.; 5–8 yrs DevOps. IaC, containers & K8s, CI/CD, monitoring; mentors junior engineers.",
+  "source": "JoinDevOps",
+  "posted": "10 Dec 2026",
+  "apply_url": "https://jobs.joindevops.com/jobs/858961829-senior-devops-engineer"
+}
