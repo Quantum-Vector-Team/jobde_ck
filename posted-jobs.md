@@ -98,3 +98,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-11 08:58 IST | Optum India | Senior DevOps Engineer (Gurugram) | https://jobs.joindevops.com/jobs/859398848-senior-devops-engineer | 18440446237151698 | 18456710746133885
 - 2026-12-11 17:58 IST | EY | DE-Cloud Infra and DevOps Engineer (GCP) (Chennai) | https://jobs.joindevops.com/jobs/859197176-de-cloud-infra-and-devops-engineer-gcp-gdsn02 | 18142402909653074 | 17868009063693042
 - 2026-12-12 08:58 IST | CGI | AWS Cloud Engineer with EKS (Bengaluru) | https://jobs.joindevops.com/jobs/859535397-aws-cloud-engineer-with-eks | 18509018398098262 | 18125810533942503
+- 2026-12-12 17:59 IST | Impact Analytics | Senior DevOps Engineer (Bengaluru) | https://jobs.joindevops.com/jobs/858961829-senior-devops-engineer | 18127003873975255 | 18121338338104700
