@@ -100,3 +100,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-12 08:58 IST | CGI | AWS Cloud Engineer with EKS (Bengaluru) | https://jobs.joindevops.com/jobs/859535397-aws-cloud-engineer-with-eks | 18509018398098262 | 18125810533942503
 - 2026-12-12 17:59 IST | Impact Analytics | Senior DevOps Engineer (Bengaluru) | https://jobs.joindevops.com/jobs/858961829-senior-devops-engineer | 18127003873975255 | 18121338338104700
 - 2026-12-13 08:58 IST | AgileEngine | Senior DevOps Engineer (Pune) | https://builtinpune.in/job/senior-devops-engineer-id98058/13208818 | 17972754993078221 | 17959821072270566
+- 2026-12-13 17:59 IST | Vrinda International | DevOps / SRE Lead Engineer (Hyderabad) | https://builtinhyderabad.in/job/devops-lead-sre-lead-engineer/13221490 | 18500656387109707 | 18460542610120208
