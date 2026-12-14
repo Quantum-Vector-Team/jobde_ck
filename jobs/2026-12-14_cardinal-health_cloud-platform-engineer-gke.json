@@ -1,0 +1,20 @@
+{
+  "role": "Cloud Platform Engineer",
+  "role_slug": "cloud",
+  "level_slug": "mid",
+  "company": "Cardinal Health",
+  "experience": "3+ Years",
+  "experience_note": "Cloud engg · Kubernetes & GCP",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Hybrid",
+  "city": "Bengaluru",
+  "location_note": "Hybrid · Karnataka, India",
+  "openings": "Hiring now",
+  "openings_note": "GKE & CI/CD team",
+  "skills": ["GCP", "Kubernetes", "GKE", "Harness CI/CD", "ArgoCD", "Terraform", "Prometheus", "Dynatrace"],
+  "eligibility": "3+ yrs cloud engineering focused on Kubernetes & GCP; hands-on CI/CD (Harness preferred), GitOps and DevSecOps scanning.",
+  "source": "Jobs Frontrunner",
+  "posted": "13 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/cardinal-health-cloud-platform-engineer-gke-ci-cd-1p8h2"
+}
