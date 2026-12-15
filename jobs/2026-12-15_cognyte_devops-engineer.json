@@ -1,0 +1,20 @@
+{
+  "role": "DevOps Engineer",
+  "role_slug": "devops",
+  "level_slug": "senior",
+  "company": "Cognyte",
+  "experience": "6–10 Years",
+  "experience_note": "Integration / System / DevOps",
+  "salary": "Not disclosed",
+  "employment_type": "See job post",
+  "work_mode": "In-Office",
+  "city": "Pune",
+  "location_note": "In-Office · Maharashtra",
+  "openings": "Hiring now",
+  "openings_note": "Senior level",
+  "skills": ["Kubernetes", "OpenShift", "Jenkins", "Terraform", "Docker", "Ansible", "AWS", "Python", "Prometheus"],
+  "eligibility": "6–10 yrs as integration/system/DevOps engineer; OpenShift/K8s cluster lifecycle, Linux, networking, Bash/Python, CI/CD.",
+  "source": "Built In Pune",
+  "posted": "14 Dec 2026",
+  "apply_url": "https://builtinpune.in/job/devops-engineer/13346759"
+}
