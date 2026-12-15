@@ -103,3 +103,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-13 17:59 IST | Vrinda International | DevOps / SRE Lead Engineer (Hyderabad) | https://builtinhyderabad.in/job/devops-lead-sre-lead-engineer/13221490 | 18500656387109707 | 18460542610120208
 - 2026-12-14 08:59 IST | Cardinal Health | Cloud Platform Engineer - GKE & CI/CD (Bengaluru) | https://jobsfrontrunner.com/jobs/cardinal-health-cloud-platform-engineer-gke-ci-cd-1p8h2 | 18661650742063621 | 18349354966279423
 - 2026-12-14 18:01 IST | Lattech | Platform Engineer (AWS / Kafka) (Hyderabad) | https://freehire.me/jobs/platform-engineer-aws-kafka-lattech-wzb6wv25 | 18144626845755173 | 18341785924278549
+- 2026-12-15 09:02 IST | Cognyte | DevOps Engineer (Pune) | https://builtinpune.in/job/devops-engineer/13346759 | 18124370338999738 | 17938097502419933
