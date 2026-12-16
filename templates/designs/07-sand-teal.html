@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Fira+Code:wght@500;600&amp;display=swap">
+<style>
+body{margin:0}
+.mono{font-family:'Fira Code',monospace}
+.card{background:#FFFDF8;border:2px solid #E8DCC4;border-left:8px solid #0F766E;border-radius:10px;padding:16px 24px;display:flex;flex-direction:column;gap:4px;box-shadow:0 6px 0 rgba(11,42,60,0.06)}
+.lbl{font-family:'Fira Code',monospace;font-size:16px;font-weight:600;color:#0F766E;letter-spacing:2px;text-transform:uppercase}
+.val{font-size:34px;font-weight:800;color:#0B2A3C;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.val.salary{color:#B93A1B}
+.note{font-size:19px;color:#4F5B62}
+.chip{font-family:'Manrope',sans-serif;font-size:20px;font-weight:700;color:#0B3F3A;background:#DDF3EF;border:2px solid #0F766E;border-radius:8px;padding:7px 16px}
+</style>
+</head>
+<body>
+<div style="width:1080px;height:1080px;box-sizing:border-box;padding:40px 64px 48px;background-color:#FBF3E4;background-image:repeating-linear-gradient(0deg,rgba(15,118,110,0.06) 0 1px,transparent 1px 34px),radial-gradient(circle at 100% 0%,rgba(228,87,46,0.18) 0,rgba(228,87,46,0) 34%),radial-gradient(circle at 0% 100%,rgba(15,118,110,0.18) 0,rgba(15,118,110,0) 42%);color:#0B2A3C;font-family:'Manrope',system-ui,sans-serif;display:flex;flex-direction:column;gap:26px;overflow:hidden;position:relative;isolation:isolate">
+<svg aria-hidden="true" style="position:absolute;right:-40px;top:150px;z-index:-1;opacity:0.22" width="420" height="360" viewBox="0 0 420 360" fill="none" stroke="#0F766E" stroke-width="3" stroke-linecap="round"><path d="M10 60 C 80 20, 140 100, 210 60 S 340 20, 410 60"/><path d="M10 120 C 80 80, 140 160, 210 120 S 340 80, 410 120"/><path d="M10 180 C 80 140, 140 220, 210 180 S 340 140, 410 180"/><path d="M10 240 C 80 200, 140 280, 210 240 S 340 200, 410 240" stroke="#E4572E"/><path d="M10 300 C 80 260, 140 340, 210 300 S 340 260, 410 300"/></svg>
+
+<div style="display:flex;justify-content:space-between;align-items:center;border-bottom:3px dashed #D6C6A5;padding-bottom:18px">
+  <div style="display:flex;align-items:center;gap:22px">
+    {{LOGO}}
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <div class="mono" style="font-size:20px;color:#0F766E;letter-spacing:1px">~/jobs/new --level={{LEVEL_SLUG}}</div>
+    </div>
+  </div>
+  <div style="font-size:19px;font-weight:800;color:#FFFFFF;background:#B93A1B;border-radius:6px;padding:10px 22px;letter-spacing:1.5px;box-shadow:4px 4px 0 #0B2A3C">NOW HIRING</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:12px">
+  <h1 style="margin:0;font-size:{{ROLE_SIZE}}px;line-height:1.02;font-weight:800;letter-spacing:-1.5px;color:#0B2A3C">{{ROLE}}</h1>
+  <div style="position:relative;padding-right:90px;font-size:34px;font-weight:700;color:#0F766E">{{COMPANY_LOGO}}{{COMPANY}}{{ROLE_ART}}</div>
+</div>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+  <div class="card"><div class="lbl">Experience</div><div class="val">{{EXPERIENCE}}</div><div class="note">{{EXPERIENCE_NOTE}}</div></div>
+  {{SALARY_CARD}}
+  <div class="card"><div class="lbl">Location</div><div class="val">{{CITY}}</div><div class="note">{{LOCATION_NOTE}}</div></div>
+  {{FOURTH_CARD}}
+</div>
+
+<div style="display:flex;flex-direction:column;gap:12px">
+  <div class="lbl">Tech stack</div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px">{{CHIPS}}</div>
+</div>
+
+<div style="font-size:22px;line-height:1.45;color:#33434C"><span style="color:#B93A1B;font-weight:800">Eligible:</span> {{ELIGIBILITY}}</div>
+
+<div style="margin-top:auto;background:#0B2A3C;border-radius:12px;padding:18px 22px 18px 34px;display:flex;justify-content:space-between;align-items:center;box-shadow:8px 8px 0 #0F766E">
+  <div style="display:flex;flex-direction:column;gap:2px">
+    <div style="font-size:30px;font-weight:800;color:#FFFFFF">Apply now · Link in description</div>
+    <div style="font-size:19px;font-weight:600;color:#BFE6DF">Listed on {{SOURCE}} · Posted {{POSTED}}</div>
+  </div>
+  <div style="width:64px;height:64px;border-radius:10px;background:#E4572E;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></div>
+</div>
+
+</div>
+</body>
+</html>

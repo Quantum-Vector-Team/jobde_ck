@@ -1,0 +1,20 @@
+{
+  "role": "DevOps Engineer",
+  "role_slug": "devsecops",
+  "level_slug": "mid",
+  "company": "Premium Parking",
+  "experience": "3–7 Years",
+  "experience_note": "DevOps, DevSecOps or cloud",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Hybrid",
+  "city": "Hyderabad",
+  "location_note": "Hybrid · India GCC",
+  "openings": "Hiring now",
+  "openings_note": "Apply by 14 Jan 2027",
+  "skills": ["AWS", "Terraform", "Jenkins", "GitHub Actions", "Kubernetes", "Docker", "Ansible", "DevSecOps"],
+  "eligibility": "3–7 yrs in DevOps, DevSecOps or cloud; AWS CI/CD with SAST/DAST/SCA scans, Terraform IaC, containers; degree required.",
+  "source": "Jobs Frontrunner",
+  "posted": "16 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/premium-parking-devops-engineer-1rgqd"
+}
