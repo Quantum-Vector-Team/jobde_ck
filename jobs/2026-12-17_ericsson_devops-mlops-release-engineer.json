@@ -1,0 +1,21 @@
+{
+  "role": "DevOps / MLOps Release Engineer",
+  "role_slug": "devops-mlops-release",
+  "level_slug": "experienced",
+  "company": "Ericsson",
+  "experience": "6+ Years",
+  "experience_note": "Min 2 yrs relevant experience",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "In-Office",
+  "city": "Chennai",
+  "location_note": "In-Office · Bangalore also listed",
+  "openings": "Hiring now",
+  "openings_note": "Req ID 795798",
+  "skills": ["Kubernetes", "Helm", "GitOps", "CI/CD", "Kustomize", "MLOps", "IaC", "SBOM"],
+  "eligibility": "Min 6 yrs overall, 2+ yrs relevant; CI/CD, GitOps, Helm/Kustomize on Kubernetes; model-serving releases & supply-chain controls.",
+  "source": "Built In Chennai",
+  "posted": "16 Dec 2026",
+  "apply_url": "https://builtinchennai.in/job/devops-mlops-release-engineer/13059528",
+  "role_art": "mlops"
+}
