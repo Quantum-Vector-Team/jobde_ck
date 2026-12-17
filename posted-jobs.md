@@ -107,3 +107,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-15 18:00 IST | Endava | Senior DevOps Engineer (Bengaluru) | https://jobsfrontrunner.com/jobs/endava-applications-management-senior-devops-engineer-1polm | 18159211867557399 | 18348695287274611
 - 2026-12-16 09:02 IST | Premium Parking | DevOps Engineer (Hyderabad) | https://jobsfrontrunner.com/jobs/premium-parking-devops-engineer-1rgqd | 17912613588671635 | 18105186350541667
 - 2026-12-16 18:00 IST | Portainer.io | Platform Engineer (Remote India) | https://jobsfrontrunner.com/jobs/portainer-io-platform-engineer-1rgg6 | 18187710484377908 | 18155872984545453
+- 2026-12-17 09:00 IST | ShyftLabs | Azure DevOps Engineer (Coimbatore) | https://jobs.lever.co/shyftlabs/5e7a3412-15f8-48e6-8ecc-8dcd0e64595a | 18028149305713195 | 17995978422086947
