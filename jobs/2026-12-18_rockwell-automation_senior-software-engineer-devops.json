@@ -1,0 +1,21 @@
+{
+  "role": "Sr. Software Engineer - DevOps",
+  "role_slug": "devops",
+  "level_slug": "senior",
+  "company": "Rockwell Automation",
+  "experience": "5+ Years",
+  "experience_note": "DevOps / Cloud / Infra automation",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Hybrid",
+  "city": "Pune",
+  "location_note": "Hybrid · Pune / Bangalore",
+  "openings": "Hiring now",
+  "openings_note": "Engineering team",
+  "skills": ["Azure", "Azure DevOps", "GitHub Actions", "Kubernetes", "Docker", "Terraform", "ArgoCD", "PowerShell", "Python"],
+  "eligibility": "B.E/B.Tech in CS/IT/ECE or equiv; hands-on Azure, Docker/K8s, CI/CD, Terraform/Bicep. AZ-104/AZ-400 a plus.",
+  "source": "Rockwell Automation (Workday) via Dreamwork",
+  "posted": "17 Dec 2026",
+  "apply_url": "https://www.dreamworkhq.com/job/65649a13-021f-4bd3-8e44-299fae93b1ec",
+  "role_art": "pipeline"
+}
