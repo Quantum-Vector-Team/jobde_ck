@@ -1,0 +1,21 @@
+{
+  "role": "Senior SRE / DevOps Engineer",
+  "role_slug": "sre",
+  "level_slug": "senior",
+  "company": "Omnidian",
+  "experience": "5+ Years",
+  "experience_note": "Cloud infra / distributed systems",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Hybrid",
+  "city": "Bengaluru",
+  "location_note": "Hybrid · Bengaluru, KA",
+  "openings": "Hiring now",
+  "openings_note": "SRE / DevOps team",
+  "skills": ["Kubernetes", "Terraform", "Ansible", "CI/CD", "Grafana", "Python", "Bash", "SLIs/SLOs"],
+  "eligibility": "5+ yrs supporting cloud infra or production platforms; Kubernetes, IaC, observability, SRE practices.",
+  "source": "Omnidian via Built In Bengaluru",
+  "posted": "18 Dec 2026",
+  "apply_url": "https://builtinbengaluru.in/job/senior-sre-devops-engineer/13750177",
+  "role_art": "reliability"
+}
