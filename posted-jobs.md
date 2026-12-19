@@ -112,3 +112,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-18 08:59 IST | Rockwell Automation | Senior Software Engineer - DevOps (Pune) | https://www.dreamworkhq.com/job/65649a13-021f-4bd3-8e44-299fae93b1ec | 17893541148688343 | 17929676037449100
 - 2026-12-18 18:00 IST | Omnidian | Senior SRE / DevOps Engineer (Bengaluru) | https://builtinbengaluru.in/job/senior-sre-devops-engineer/13750177 | 18102067712444923 | 18028589723717874
 - 2026-12-19 09:00 IST | AgileEngine | Mid-level/Senior DevOps Engineer (New Delhi) | https://builtindelhi.in/job/mid-level-senior-devops-engineer-id107504/13743285 | 18368845192222070 | 18362889391172695
+- 2026-12-19 18:00 IST | Mobility Global | Senior Cloud Engineer - AWS (Bengaluru) | https://jobsfrontrunner.com/jobs/mobility-global-senior-cloud-engineer-aws-1u764 | 18022805687971314 | 18464187772121688
