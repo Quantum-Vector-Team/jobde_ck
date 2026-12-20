@@ -113,3 +113,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-18 18:00 IST | Omnidian | Senior SRE / DevOps Engineer (Bengaluru) | https://builtinbengaluru.in/job/senior-sre-devops-engineer/13750177 | 18102067712444923 | 18028589723717874
 - 2026-12-19 09:00 IST | AgileEngine | Mid-level/Senior DevOps Engineer (New Delhi) | https://builtindelhi.in/job/mid-level-senior-devops-engineer-id107504/13743285 | 18368845192222070 | 18362889391172695
 - 2026-12-19 18:00 IST | Mobility Global | Senior Cloud Engineer - AWS (Bengaluru) | https://jobsfrontrunner.com/jobs/mobility-global-senior-cloud-engineer-aws-1u764 | 18022805687971314 | 18464187772121688
+- 2026-12-20 09:01 IST | Circana | Senior DevOps Engineer (Bengaluru) | https://jobsfrontrunner.com/jobs/circana-senior-devops-engineer-1t4gc | 18035111897691406 | 18123456416589436
