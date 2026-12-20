@@ -1,0 +1,21 @@
+{
+  "role": "Site Reliability Engineer",
+  "role_slug": "site-reliability-engineer",
+  "level_slug": "mid",
+  "company": "Innovapptive",
+  "experience": "5–7 Years",
+  "experience_note": "SRE / Platform / DevOps",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "On-site",
+  "city": "Hyderabad",
+  "location_note": "On-site · Hyderabad, Telangana",
+  "openings": "Hiring now",
+  "openings_note": "Salaried · Bonus · Medical",
+  "skills": ["Kubernetes", "AWS EKS", "Helm", "Terraform", "GitHub Actions", "Argo CD", "Python", "Go", "Prometheus"],
+  "eligibility": "5–7 yrs in SRE/Platform/DevOps; production Python or Go; EKS, Helm, Karpenter; OpenTofu/Terraform, GitHub Actions, ArgoCD.",
+  "source": "freehire",
+  "posted": "18 Dec 2026",
+  "role_art": "reliability",
+  "apply_url": "https://freehire.me/jobs/site-reliability-engineering-innovapptive-bciedvb7"
+}
