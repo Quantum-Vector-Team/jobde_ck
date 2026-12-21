@@ -1,0 +1,21 @@
+{
+  "role": "DevOps Engineer – Cloud & DC",
+  "role_slug": "devops-engineer",
+  "level_slug": "mid",
+  "company": "Solventum",
+  "experience": "3–5 Years",
+  "experience_note": "Cloud infrastructure / DevOps",
+  "salary": "₹18–26 LPA",
+  "employment_type": "Full-time",
+  "work_mode": "Hybrid",
+  "city": "Bengaluru",
+  "location_note": "Hybrid · 2 days/week in office",
+  "openings": "Hiring now",
+  "openings_note": "Posted 20 Dec 2026",
+  "skills": ["AWS", "Terraform", "Python", "Bash", "PowerShell", "CloudFormation", "Azure", "GCP"],
+  "eligibility": "Bachelor's + 3 yrs (or 5 yrs) in cloud infra or DevOps; 2 yrs automation with Python, Bash, PowerShell, Terraform or CloudFormation.",
+  "source": "Jobfound",
+  "posted": "20 Dec 2026",
+  "role_art": "cloud",
+  "apply_url": "https://jobfound.org/job/solventum-is-hiring-for-devops-engineer-cloud-datacenter-operations-bangalore-hybrid-india-20-december-2026"
+}
