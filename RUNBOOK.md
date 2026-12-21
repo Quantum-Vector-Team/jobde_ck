@@ -36,7 +36,7 @@ The JobDeck logo (`assets/logo.png`) is shown top-left on every template; the re
 ### 2a. Design rotation — a NEW design every 5 days
 - Periods (IST): period 00 = up to 15 Nov 2026; period 01 = 16–20 Nov 2026; period 02 = 21–25 Nov; and so on, 5 days each (`python3 scripts/render_poster.py --which` prints today's period and design).
 - Each period uses its own design file `templates/designs/NN-<name>.html` (NN = period number, 2 digits). Every period must look new — never reuse an older design.
-- Already prepared: 00-terminal-dark (used), 01-paper-light, 02-gradient-glass, 03-blueprint.
+- Already prepared: 00-terminal-dark (used), 01-paper-light, 02-gradient-glass, 03-blueprint, 04-forest-lime, 05-ember-slate, 06-lilac-pop, 07-sand-teal, 08-winter-frost.
 - If the render exits with code 3 / prints `NEW_TEMPLATE_NEEDED`, do section 2b first, then render again.
 
 ### 2b. Making the new design (only when NEW_TEMPLATE_NEEDED)
