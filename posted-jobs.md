@@ -118,3 +118,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-21 09:00 IST | Valocity | Cloud Engineer (Azure) (Remote India) | https://jobsfrontrunner.com/jobs/valocity-cloud-engineer-1uw2o | 18121435267833041 | 18115964048291608
 - 2026-12-21 17:58 IST | Solventum | DevOps Engineer - Cloud & Datacenter Operations (Bengaluru) | https://jobfound.org/job/solventum-is-hiring-for-devops-engineer-cloud-datacenter-operations-bangalore-hybrid-india-20-december-2026 | 18039193874752146 | 18140951368777962
 - 2026-12-22 08:59 IST | Agivant Technologies | DevOps Engineer (EDA) (Pune) | https://builtinpune.in/job/devops-engineer-eda/13825539 | 18185806171449241 | 18121140161150225
+- 2026-12-22 17:59 IST | Oracle | Senior Site Reliability Engineer (Bengaluru) | https://jobsfrontrunner.com/jobs/oracle-senior-site-reliability-engineer-yung | 18023325044973456 | 17917524366581157
