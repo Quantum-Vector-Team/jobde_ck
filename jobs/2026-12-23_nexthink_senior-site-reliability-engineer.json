@@ -1,0 +1,21 @@
+{
+  "role": "Senior SRE",
+  "role_slug": "sre",
+  "level_slug": "senior",
+  "company": "Nexthink",
+  "experience": "5+ Years",
+  "experience_note": "SRE / Platform Engineering",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Hybrid",
+  "city": "Bengaluru",
+  "location_note": "Hybrid · Bengaluru, KA",
+  "openings": "Hiring now",
+  "openings_note": "Site Reliability",
+  "skills": ["AWS", "Terraform", "Kubernetes", "Docker", "Helm", "Python", "Go", "Datadog", "Jenkins"],
+  "eligibility": "Bachelor's in CS or related field with 5+ yrs in site reliability or platform engineering; AWS, Terraform, K8s, Helm.",
+  "source": "Nexthink via Jobs Frontrunner",
+  "posted": "23 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/nexthink-senior-site-reliability-engineer-1wp9x",
+  "role_art": "reliability"
+}
