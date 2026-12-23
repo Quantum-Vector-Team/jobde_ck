@@ -1,0 +1,21 @@
+{
+  "role": "DevOps Engineer",
+  "role_slug": "devops",
+  "level_slug": "mid",
+  "company": "RoboMQ",
+  "experience": "3+ Years",
+  "experience_note": "DevOps / Platform / SRE",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Hybrid",
+  "city": "Jaipur",
+  "location_note": "Hybrid · Jaipur, RJ",
+  "openings": "Hiring now",
+  "openings_note": "DevOps · DevSecOps",
+  "skills": ["Kubernetes", "Docker", "AWS", "Terraform", "Jenkins", "GitHub Actions", "Prometheus", "Grafana"],
+  "eligibility": "B.Tech with 3+ yrs in DevOps, Platform Engineering or SRE; strong shell scripting, OWASP security know-how; on-call.",
+  "source": "RoboMQ via Jobs Frontrunner",
+  "posted": "21 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/robomq-devops-engineer-1vucc",
+  "role_art": "containers"
+}
