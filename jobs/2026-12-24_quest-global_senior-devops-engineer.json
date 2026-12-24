@@ -1,0 +1,21 @@
+{
+  "role": "Senior DevOps Engineer",
+  "role_slug": "devops",
+  "level_slug": "senior",
+  "company": "Quest Global",
+  "experience": "4–6 Years",
+  "experience_note": "DevOps experience",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "AWS · Azure",
+  "city": "Bengaluru",
+  "location_note": "Karnataka, India",
+  "openings": "Hiring now",
+  "openings_note": "Apply by 14 Jan 2027",
+  "skills": ["AWS", "Azure", "Jenkins", "GitLab", "Groovy", "Terraform", "Docker", "Kubernetes", "Helm"],
+  "eligibility": "4–6 years of DevOps experience; AWS (EC2, S3, IAM, SSM), Azure VMs, Linux troubleshooting, Docker and Kubernetes with Helm.",
+  "source": "Quest Global via Jobs Frontrunner",
+  "posted": "24 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/quest-global-senior-devops-engineer-aws-jenkins-gitlab-groovy-1xxxd",
+  "role_art": "pipeline"
+}
