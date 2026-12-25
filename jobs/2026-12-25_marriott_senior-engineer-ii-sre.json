@@ -1,0 +1,21 @@
+{
+  "role": "Senior Engineer II - SRE",
+  "role_slug": "sre",
+  "level_slug": "senior",
+  "company": "Marriott",
+  "experience": "6+ Years",
+  "experience_note": "SRE / Cloud Ops / DevOps",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "AWS · AIOps",
+  "city": "Hyderabad",
+  "location_note": "Telangana, India",
+  "openings": "Hiring now",
+  "openings_note": "Site Reliability",
+  "skills": ["AWS", "Kubernetes", "Terraform", "Ansible", "Python", "Prometheus", "Grafana", "Dynatrace", "CI/CD"],
+  "eligibility": "6+ yrs across SRE, cloud ops, DevOps or platform engineering; SLOs & error budgets, incident leadership, AIOps/MLOps, Python.",
+  "source": "Marriott via Jobs Frontrunner",
+  "posted": "24 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/marriott-senior-engineer-ii-sre-ihc461-1xzzi",
+  "role_art": "reliability"
+}
