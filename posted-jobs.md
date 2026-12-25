@@ -123,3 +123,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-23 17:58 IST | Nexthink | Senior Site Reliability Engineer (Bengaluru) | https://jobsfrontrunner.com/jobs/nexthink-senior-site-reliability-engineer-1wp9x | 18132507293479846 | 18348783304275849
 - 2026-12-24 08:58 IST | Wipro | DevOps Engineer L3 (Hyderabad) | https://jobsfrontrunner.com/jobs/wipro-devops-engineer-l3-1ap84 | 18149896939582041 | 18477218779189014
 - 2026-12-24 17:58 IST | Quest Global | Senior DevOps Engineer (Bengaluru) | https://jobsfrontrunner.com/jobs/quest-global-senior-devops-engineer-aws-jenkins-gitlab-groovy-1xxxd | 18136132417762688 | 18120063557168166
+- 2026-12-25 08:58 IST | Marriott | Senior Engineer II - SRE (Hyderabad) | https://jobsfrontrunner.com/jobs/marriott-senior-engineer-ii-sre-ihc461-1xzzi | 18111631982333467 | 17994454212083434
