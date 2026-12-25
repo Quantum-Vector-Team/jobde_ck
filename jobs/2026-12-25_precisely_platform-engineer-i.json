@@ -1,0 +1,21 @@
+{
+  "role": "Platform Engineer I",
+  "role_slug": "platform-engineer",
+  "level_slug": "mid",
+  "company": "Precisely",
+  "experience": "3–5 Years",
+  "experience_note": "Platform / SRE / DevOps",
+  "salary": "₹14–20 LPA",
+  "employment_type": "Full-time",
+  "work_mode": "Remote",
+  "city": "Remote India",
+  "location_note": "Work from anywhere in India",
+  "openings": "Hiring now",
+  "openings_note": "Platform Engineering",
+  "skills": ["Kubernetes", "Go", "Python", "AWS", "Azure", "GCP", "Terraform", "Docker", "Prometheus"],
+  "eligibility": "3–5 yrs in platform eng, SRE or DevOps with production support; IaC (Terraform/Ansible), containers, SaaS ops.",
+  "source": "Precisely via Jobs Frontrunner",
+  "posted": "24 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/precisely-platform-engineer-i-1ypof",
+  "role_art": "containers"
+}
