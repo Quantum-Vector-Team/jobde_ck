@@ -1,0 +1,21 @@
+{
+  "role": "Senior Cloud Platform Engineer",
+  "role_slug": "senior-cloud-platform-engineer",
+  "level_slug": "senior",
+  "company": "Dassault Systèmes",
+  "experience": "5+ Years",
+  "experience_note": "Large production environments",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Full-time",
+  "city": "Pune",
+  "location_note": "Pimpri-Chinchwad, Maharashtra",
+  "openings": "Hiring now",
+  "openings_note": "Apply by 8 Jan 2027",
+  "skills": ["AWS", "Kubernetes", "Helm", "Terraform", "Ansible", "Python", "Prometheus", "Grafana", "Linux"],
+  "eligibility": "BE/B.Tech CS/IT; 5+ yrs cloud, SRE or DevOps in large production; AWS/Outscale, K8s, IaC, observability.",
+  "source": "Dassault Systèmes via Jobs Frontrunner",
+  "posted": "24 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/dassault-systemes-senior-cloud-platform-engineer-1yw3a",
+  "role_art": "cloud"
+}
