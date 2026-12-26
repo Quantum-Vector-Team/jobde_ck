@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&amp;family=Red+Hat+Mono:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+.mono{font-family:'Red Hat Mono',monospace}
+.card{background:linear-gradient(150deg,#22141B 0%,#1A0F15 100%);border:1px solid #4A2532;border-left:6px solid #F43F5E;border-radius:10px;padding:16px 26px;display:flex;flex-direction:column;gap:4px;box-shadow:0 14px 30px rgba(0,0,0,0.35)}
+.lbl{font-family:'Red Hat Mono',monospace;font-size:16px;font-weight:700;color:#FDA4AF;letter-spacing:3px;text-transform:uppercase}
+.val{font-size:34px;font-weight:800;color:#FFF7F0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.val.salary{color:#FCD34D}
+.note{font-size:19px;color:#D9C2C8}
+.chip{font-family:'Archivo',sans-serif;font-size:20px;font-weight:600;color:#FFF7F0;background:rgba(244,63,94,0.12);border:2px solid #F43F5E;border-radius:6px;padding:7px 16px}
+</style>
+</head>
+<body>
+<div style="width:1080px;height:1080px;box-sizing:border-box;padding:40px 64px 48px;background-color:#120A0E;background-image:repeating-linear-gradient(135deg,rgba(244,63,94,0.05) 0 2px,transparent 2px 22px),radial-gradient(circle at 88% 12%,rgba(244,63,94,0.30) 0%,transparent 42%),radial-gradient(circle at 5% 95%,rgba(252,211,77,0.12) 0%,transparent 40%);color:#FFF7F0;font-family:'Archivo',system-ui,sans-serif;display:flex;flex-direction:column;gap:26px;overflow:hidden;position:relative;isolation:isolate">
+<svg aria-hidden="true" style="position:absolute;right:-110px;top:90px;z-index:-1;opacity:0.22" width="420" height="420" viewBox="0 0 200 200" fill="none" stroke="#F43F5E" stroke-width="1.6"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="76"/><circle cx="100" cy="100" r="56"/><circle cx="100" cy="100" r="36"/><path d="M100 0V200M0 100H200"/></svg>
+<svg aria-hidden="true" style="position:absolute;left:-40px;bottom:150px;z-index:-1;opacity:0.14" width="200" height="200" viewBox="0 0 100 100" fill="#FCD34D"><g><rect x="0" y="0" width="8" height="8"/><rect x="23" y="0" width="8" height="8"/><rect x="46" y="0" width="8" height="8"/><rect x="69" y="0" width="8" height="8"/><rect x="0" y="23" width="8" height="8"/><rect x="23" y="23" width="8" height="8"/><rect x="46" y="23" width="8" height="8"/><rect x="0" y="46" width="8" height="8"/><rect x="23" y="46" width="8" height="8"/><rect x="0" y="69" width="8" height="8"/></g></svg>
+
+<div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #4A2532;padding-bottom:18px">
+  <div style="display:flex;align-items:center;gap:22px">
+    {{LOGO}}
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <div class="mono" style="font-size:20px;color:#FDA4AF;letter-spacing:1px">&gt; helm install job --set level={{LEVEL_SLUG}}</div>
+    </div>
+  </div>
+  <div style="font-size:19px;font-weight:800;color:#120A0E;background:#FCD34D;border-radius:6px;padding:10px 22px;letter-spacing:2.5px;box-shadow:4px 4px 0 #F43F5E">● NOW HIRING</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:12px">
+  <h1 style="margin:0;font-size:{{ROLE_SIZE}}px;line-height:1.04;font-weight:900;letter-spacing:-1.5px;color:#FFF7F0">{{ROLE}}</h1>
+  <div style="position:relative;padding-right:90px;font-size:34px;font-weight:600;color:#FB7185">{{COMPANY_LOGO}}{{COMPANY}}{{ROLE_ART}}</div>
+</div>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+  <div class="card"><div class="lbl">Experience</div><div class="val">{{EXPERIENCE}}</div><div class="note">{{EXPERIENCE_NOTE}}</div></div>
+  {{SALARY_CARD}}
+  <div class="card"><div class="lbl">Location</div><div class="val">{{CITY}}</div><div class="note">{{LOCATION_NOTE}}</div></div>
+  {{FOURTH_CARD}}
+</div>
+
+<div style="display:flex;flex-direction:column;gap:12px">
+  <div class="lbl">Tech stack</div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px">{{CHIPS}}</div>
+</div>
+
+<div style="font-size:22px;line-height:1.45;color:#E8D6DB"><span style="color:#FCD34D;font-weight:800">Eligible:</span> {{ELIGIBILITY}}</div>
+
+<div style="margin-top:auto;background:linear-gradient(100deg,#BE123C 0%,#F43F5E 100%);border-radius:10px;padding:16px 18px 16px 36px;display:flex;justify-content:space-between;align-items:center;box-shadow:8px 8px 0 #FCD34D">
+  <div style="display:flex;flex-direction:column;gap:2px">
+    <div style="font-size:30px;font-weight:800;color:#FFFFFF">Apply now · Link in description</div>
+    <div style="font-size:19px;font-weight:500;color:#FFE4E8">Listed on {{SOURCE}} · Posted {{POSTED}}</div>
+  </div>
+  <div style="width:66px;height:66px;border-radius:8px;background:#120A0E;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FCD34D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></div>
+</div>
+
+</div>
+</body>
+</html>
