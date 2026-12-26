@@ -125,3 +125,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-24 17:58 IST | Quest Global | Senior DevOps Engineer (Bengaluru) | https://jobsfrontrunner.com/jobs/quest-global-senior-devops-engineer-aws-jenkins-gitlab-groovy-1xxxd | 18136132417762688 | 18120063557168166
 - 2026-12-25 08:58 IST | Marriott | Senior Engineer II - SRE (Hyderabad) | https://jobsfrontrunner.com/jobs/marriott-senior-engineer-ii-sre-ihc461-1xzzi | 18111631982333467 | 17994454212083434
 - 2026-12-25 17:53 IST | Precisely | Platform Engineer I (Remote India) | https://jobsfrontrunner.com/jobs/precisely-platform-engineer-i-1ypof | 18101463836691285 | 18025086272970244
+- 2026-12-26 08:59 IST | Larsen & Toubro (L&T) | DevOps Engineer (Chennai) | https://jobsfrontrunner.com/jobs/larsen-toubro-l-t-devops-engineer-1z1na | 18140753392709037 | 18159168196542093
