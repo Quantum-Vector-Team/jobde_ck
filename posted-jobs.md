@@ -128,3 +128,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-26 08:59 IST | Larsen & Toubro (L&T) | DevOps Engineer (Chennai) | https://jobsfrontrunner.com/jobs/larsen-toubro-l-t-devops-engineer-1z1na | 18140753392709037 | 18159168196542093
 - 2026-12-26 17:59 IST | Dassault Systèmes | Senior Cloud Platform Engineer (Pune) | https://jobsfrontrunner.com/jobs/dassault-systemes-senior-cloud-platform-engineer-1yw3a | 18123557269794694 | 18116965550275382
 - 2026-12-27 08:58 IST | Kaplan | Site Reliability Engineer II (Bengaluru) | https://jobsfrontrunner.com/jobs/kaplan-site-reliability-engineer-ii-1zwyn | 18031804748937329 | 18151015039502044
+- 2026-12-27 17:58 IST | Molex (Koch) | DevOps Engineer (Bengaluru) | https://jobsfrontrunner.com/jobs/koch-devops-engineer-209h7 | 18195160165423474 | 17918559378583981
