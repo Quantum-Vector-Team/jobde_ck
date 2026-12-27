@@ -127,3 +127,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-25 17:53 IST | Precisely | Platform Engineer I (Remote India) | https://jobsfrontrunner.com/jobs/precisely-platform-engineer-i-1ypof | 18101463836691285 | 18025086272970244
 - 2026-12-26 08:59 IST | Larsen & Toubro (L&T) | DevOps Engineer (Chennai) | https://jobsfrontrunner.com/jobs/larsen-toubro-l-t-devops-engineer-1z1na | 18140753392709037 | 18159168196542093
 - 2026-12-26 17:59 IST | Dassault Systèmes | Senior Cloud Platform Engineer (Pune) | https://jobsfrontrunner.com/jobs/dassault-systemes-senior-cloud-platform-engineer-1yw3a | 18123557269794694 | 18116965550275382
+- 2026-12-27 08:58 IST | Kaplan | Site Reliability Engineer II (Bengaluru) | https://jobsfrontrunner.com/jobs/kaplan-site-reliability-engineer-ii-1zwyn | 18031804748937329 | 18151015039502044
