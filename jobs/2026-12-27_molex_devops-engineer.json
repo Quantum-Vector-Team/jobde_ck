@@ -1,0 +1,21 @@
+{
+  "role": "DevOps Engineer",
+  "role_slug": "devops-engineer",
+  "level_slug": "mid",
+  "company": "Molex",
+  "experience": "5+ Years",
+  "experience_note": "DevOps & release mgmt",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Hybrid",
+  "city": "Bengaluru",
+  "location_note": "Hybrid · Karnataka, India",
+  "openings": "Hiring now",
+  "openings_note": "Apply by 25 Jan 2027",
+  "skills": ["GitLab CI/CD", "GitLab Runner", "Docker", "Podman", "Python", "Bash", "Linux", "GNU Make"],
+  "eligibility": "5+ yrs DevOps & software release mgmt; BE/ME in ECE, CS or equivalent; Linux & Windows infra; Agile/SAFe.",
+  "source": "Molex (Koch) via Jobs Frontrunner",
+  "posted": "26 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/koch-devops-engineer-209h7",
+  "role_art": "pipeline"
+}
