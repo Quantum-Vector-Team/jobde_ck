@@ -1,0 +1,21 @@
+{
+  "role": "Site Reliability Engineer 2",
+  "role_slug": "site-reliability-engineer-2",
+  "level_slug": "mid",
+  "company": "Microsoft",
+  "experience": "4+ Years",
+  "experience_note": "Software engineering",
+  "salary": "Not disclosed",
+  "employment_type": "Hybrid role",
+  "work_mode": "Hybrid",
+  "city": "Hyderabad",
+  "location_note": "Hybrid · Telangana, India",
+  "openings": "Hiring now",
+  "openings_note": "Listed till 16 Jan 2027",
+  "skills": ["Azure", "Python", "C#", "PowerShell", "KQL / Kusto", "Grafana", "PagerDuty", "Incident Mgmt"],
+  "eligibility": "4+ yrs software engineering; SRE & incident management on Azure; must pass Microsoft Cloud background check.",
+  "source": "Microsoft via Jobs Frontrunner",
+  "posted": "26 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/microsoft-site-reliability-engineer-2-microsoft-20bw3",
+  "role_art": "reliability"
+}
