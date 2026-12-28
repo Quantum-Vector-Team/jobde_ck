@@ -1,0 +1,21 @@
+{
+  "role": "DevOps Engineer",
+  "role_slug": "devops-engineer",
+  "level_slug": "mid",
+  "company": "Sia Partners",
+  "experience": "4+ Years",
+  "experience_note": "DevOps experience",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "On-site",
+  "city": "Mumbai",
+  "location_note": "On-site · Maharashtra, India",
+  "openings": "Hiring now",
+  "openings_note": "Listed till 17 Jan 2027",
+  "skills": ["Python", "Docker", "Kubernetes", "Terraform", "AWS", "GCP", "Azure", "CI/CD"],
+  "eligibility": "Engineering background, 4+ yrs DevOps; strong Python; AWS, GCP or Azure; Terraform IaC; fluent English.",
+  "source": "Sia Partners via Jobs Frontrunner",
+  "posted": "27 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/sia-partners-devops-engineer-20xtv",
+  "role_art": "containers"
+}
