@@ -130,3 +130,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-27 08:58 IST | Kaplan | Site Reliability Engineer II (Bengaluru) | https://jobsfrontrunner.com/jobs/kaplan-site-reliability-engineer-ii-1zwyn | 18031804748937329 | 18151015039502044
 - 2026-12-27 17:58 IST | Molex (Koch) | DevOps Engineer (Bengaluru) | https://jobsfrontrunner.com/jobs/koch-devops-engineer-209h7 | 18195160165423474 | 17918559378583981
 - 2026-12-28 08:58 IST | Microsoft | Site Reliability Engineer 2 (Hyderabad) | https://jobsfrontrunner.com/jobs/microsoft-site-reliability-engineer-2-microsoft-20bw3 | 18084644744562611 | 18104188265688197
+- 2026-12-28 17:57 IST | Sia Partners | DevOps Engineer (Mumbai) | https://jobsfrontrunner.com/jobs/sia-partners-devops-engineer-20xtv | 18166594627501537 | 18101149361484983
