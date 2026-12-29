@@ -1,0 +1,21 @@
+{
+  "role": "DevOps Engineer",
+  "role_slug": "devops-engineer",
+  "level_slug": "mid",
+  "company": "OpenObserve Inc.",
+  "experience": "3+ Years",
+  "experience_note": "DevOps / cloud / infra",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Remote",
+  "city": "Remote India",
+  "location_note": "Remote · India",
+  "openings": "Hiring now",
+  "openings_note": "Applications close 4 Jan 2027",
+  "skills": ["Kubernetes", "AWS", "Terraform", "Helm", "Prometheus", "Grafana", "GitOps", "Bash", "Python"],
+  "eligibility": "3+ yrs hands-on DevOps, cloud or infra; strong Kubernetes & containers; Terraform/OpenTofu; CI/CD & GitOps.",
+  "source": "OpenObserve via Jobs Frontrunner",
+  "posted": "28 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/openobserve-inc-devops-engineer-21r3a",
+  "role_art": "observability"
+}
