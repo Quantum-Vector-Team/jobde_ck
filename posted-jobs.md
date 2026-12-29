@@ -132,3 +132,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-28 08:58 IST | Microsoft | Site Reliability Engineer 2 (Hyderabad) | https://jobsfrontrunner.com/jobs/microsoft-site-reliability-engineer-2-microsoft-20bw3 | 18084644744562611 | 18104188265688197
 - 2026-12-28 17:57 IST | Sia Partners | DevOps Engineer (Mumbai) | https://jobsfrontrunner.com/jobs/sia-partners-devops-engineer-20xtv | 18166594627501537 | 18101149361484983
 - 2026-12-29 08:58 IST | Cisco | Site Reliability Engineer, Observability (India) | https://jobsfrontrunner.com/jobs/cisco-site-reliability-engineer-observability-20p67 | 18388192954236880 | 18161560102529531
+- 2026-12-29 17:58 IST | OpenObserve Inc. | DevOps Engineer (Remote India) | https://jobsfrontrunner.com/jobs/openobserve-inc-devops-engineer-21r3a | 18105565064462031 | 18001459860063836
