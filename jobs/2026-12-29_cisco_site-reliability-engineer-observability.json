@@ -1,0 +1,21 @@
+{
+  "role": "SRE, Observability",
+  "role_slug": "site-reliability-engineer-observability",
+  "level_slug": "mid-senior",
+  "company": "Cisco",
+  "experience": "5+ Years",
+  "experience_note": "SRE / cloud infra / backend",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "On-site",
+  "city": "India",
+  "location_note": "On-site · India",
+  "openings": "Hiring now",
+  "openings_note": "Applications close 26 Jan 2027",
+  "skills": ["Kubernetes", "AWS", "GCP", "Python", "Go", "Terraform", "Prometheus", "Grafana", "Kafka"],
+  "eligibility": "5+ yrs in SRE, cloud infra or backend; large-scale distributed systems & microservices; AWS/GCP, K8s, Python or Go.",
+  "source": "Cisco via Jobs Frontrunner",
+  "posted": "27 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/cisco-site-reliability-engineer-observability-20p67",
+  "role_art": "observability"
+}
