@@ -1,0 +1,21 @@
+{
+  "role": "Azure Cloud Engineer",
+  "role_slug": "azure-cloud-engineer",
+  "level_slug": "mid",
+  "company": "Coditude",
+  "experience": "4+ Years",
+  "experience_note": "Production Azure experience",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "On-site",
+  "city": "Pune",
+  "location_note": "Pimpri-Chinchwad · On-site",
+  "openings": "Hiring now",
+  "openings_note": "Applications close 27 Jan 2027",
+  "skills": ["Azure", "Terraform", "GitHub Actions", "Azure Monitor", "Log Analytics", "Docker", "CI/CD", "Linux", "Shell"],
+  "eligibility": "4+ yrs production Azure; Azure networking (VPN, hub-spoke, DNS); Terraform modules & remote state; CI/CD with approvals & rollback.",
+  "source": "Coditude via Jobs Frontrunner",
+  "posted": "28 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/coditude-azure-cloud-engineer-pimpri-chinchwad-21zsg",
+  "role_art": "cloud"
+}
