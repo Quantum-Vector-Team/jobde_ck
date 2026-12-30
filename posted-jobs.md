@@ -134,3 +134,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-29 08:58 IST | Cisco | Site Reliability Engineer, Observability (India) | https://jobsfrontrunner.com/jobs/cisco-site-reliability-engineer-observability-20p67 | 18388192954236880 | 18161560102529531
 - 2026-12-29 17:58 IST | OpenObserve Inc. | DevOps Engineer (Remote India) | https://jobsfrontrunner.com/jobs/openobserve-inc-devops-engineer-21r3a | 18105565064462031 | 18001459860063836
 - 2026-12-30 09:00 IST | Coditude | Azure Cloud Engineer (Pune) | https://jobsfrontrunner.com/jobs/coditude-azure-cloud-engineer-pimpri-chinchwad-21zsg | 17893464873690927 | 18139504040477872
+- 2026-12-30 17:54 IST | Zscaler | Sr. Site Reliability Engineer (Bengaluru) | https://jobsfrontrunner.com/jobs/zscaler-sr-site-reliability-engineer-linux-network-troubleshooting-automation-22hb3 | 18140924248708436 | 18084950243765723
