@@ -1,0 +1,21 @@
+{
+  "role": "Sr. Site Reliability Engineer",
+  "role_slug": "sr-site-reliability-engineer",
+  "level_slug": "senior",
+  "company": "Zscaler",
+  "experience": "3+ Years",
+  "experience_note": "Large-scale distributed systems on Linux/UNIX",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Hybrid",
+  "city": "Bengaluru",
+  "location_note": "Hybrid · Applicants in India",
+  "openings": "Hiring now",
+  "openings_note": "Applications close 27 Feb 2027",
+  "skills": ["Linux", "Python", "Go", "AWS", "Kubernetes", "Terraform", "Ansible", "Grafana", "Jenkins"],
+  "eligibility": "3+ yrs Linux/UNIX distributed systems; Python automation; AWS, Terraform, Ansible; EKS/GKE; DNS/TLS networking; SLIs/SLOs.",
+  "source": "Zscaler via Jobs Frontrunner",
+  "posted": "29 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/zscaler-sr-site-reliability-engineer-linux-network-troubleshooting-automation-22hb3",
+  "role_art": "reliability"
+}
