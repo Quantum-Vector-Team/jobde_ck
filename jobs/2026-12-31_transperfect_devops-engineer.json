@@ -1,0 +1,21 @@
+{
+  "role": "DevOps Engineer",
+  "role_slug": "devops-engineer",
+  "level_slug": "mid",
+  "company": "TransPerfect",
+  "experience": "4+ Years",
+  "experience_note": "In DevOps, SRE or a related role",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "On-site",
+  "city": "Pune",
+  "location_note": "On-site · Applicants in India",
+  "openings": "Hiring now",
+  "openings_note": "Applications close 29 Apr 2027",
+  "skills": ["AWS", "GitHub Actions", "Docker", "Linux", "Nginx", "Terraform", "Python", "Bash"],
+  "eligibility": "4+ yrs DevOps/SRE; CI/CD with GitHub Actions; Docker; AWS; Linux & Nginx; DNS, SSL, CDN, caching; monitoring & logging.",
+  "source": "TransPerfect via Jobs Frontrunner",
+  "posted": "30 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/transperfect-devops-engineer-pune-23c15",
+  "role_art": "pipeline"
+}
