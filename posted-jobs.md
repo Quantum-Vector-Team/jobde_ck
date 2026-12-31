@@ -136,3 +136,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-30 09:00 IST | Coditude | Azure Cloud Engineer (Pune) | https://jobsfrontrunner.com/jobs/coditude-azure-cloud-engineer-pimpri-chinchwad-21zsg | 17893464873690927 | 18139504040477872
 - 2026-12-30 17:54 IST | Zscaler | Sr. Site Reliability Engineer (Bengaluru) | https://jobsfrontrunner.com/jobs/zscaler-sr-site-reliability-engineer-linux-network-troubleshooting-automation-22hb3 | 18140924248708436 | 18084950243765723
 - 2026-12-31 08:54 IST | TransPerfect | DevOps Engineer (Pune) | https://jobsfrontrunner.com/jobs/transperfect-devops-engineer-pune-23c15 | 18047988077899989 | 17969360181264564
+- 2026-12-31 17:58 IST | PDI Technologies | DevOps Engineer II (Hyderabad) | https://jobsfrontrunner.com/jobs/pdi-technologies-devops-engineer-ii-241fz | 18153343636567462 | 18036500864864248
