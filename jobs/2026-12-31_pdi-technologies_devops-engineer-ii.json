@@ -1,0 +1,21 @@
+{
+  "role": "DevOps Engineer II",
+  "role_slug": "devops-engineer-ii",
+  "level_slug": "mid",
+  "company": "PDI Technologies",
+  "experience": "4–7 Years",
+  "experience_note": "DevOps exp · 1+ yr leading initiatives",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "On-site",
+  "city": "Hyderabad",
+  "location_note": "On-site · also Chennai",
+  "openings": "Hiring now",
+  "openings_note": "Listed until 21 Jan 2027",
+  "skills": ["Azure", "Azure DevOps", "Terraform", "Ansible", "Docker", "Kubernetes", "Python", "Grafana"],
+  "eligibility": "4–7 yrs DevOps; hands-on Azure; Azure DevOps YAML pipelines; IaC with Terraform/Bicep/Ansible; Docker & K8s; scripting.",
+  "source": "PDI Technologies via Jobs Frontrunner",
+  "posted": "31 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/pdi-technologies-devops-engineer-ii-241fz",
+  "role_art": "pipeline"
+}
