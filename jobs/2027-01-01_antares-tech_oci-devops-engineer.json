@@ -1,0 +1,21 @@
+{
+  "role": "OCI DevOps Engineer",
+  "role_slug": "oci-devops-engineer",
+  "level_slug": "mid",
+  "company": "Antares Tech",
+  "experience": "3+ Years",
+  "experience_note": "DevOps / cloud ops · live OCI production",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Remote",
+  "city": "Remote India",
+  "location_note": "Remote · Noida-based team",
+  "openings": "Hiring now",
+  "openings_note": "Applications close 29 Jan 2027",
+  "skills": ["OCI", "Kubernetes", "OKE", "Terraform", "Linux", "IaC", "Monitoring", "Logging", "IAM"],
+  "eligibility": "3+ yrs DevOps/cloud ops; hands-on OCI in production; L2/L3 support & incident mgmt; Terraform; Linux & Kubernetes/OKE.",
+  "source": "Antares Tech via Jobs Frontrunner",
+  "posted": "31 Dec 2026",
+  "apply_url": "https://jobsfrontrunner.com/jobs/antares-tech-oci-devops-engineer-23mx7",
+  "role_art": "cloud"
+}
