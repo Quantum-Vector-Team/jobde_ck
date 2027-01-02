@@ -1,0 +1,21 @@
+{
+  "role": "Platform Engineer",
+  "role_slug": "platform-engineer",
+  "level_slug": "mid",
+  "company": "CommBank",
+  "experience": "4+ Years",
+  "experience_note": "Platform / production eng / observability",
+  "salary": "Not disclosed",
+  "employment_type": "Full-time",
+  "work_mode": "Observability team",
+  "city": "Bengaluru",
+  "location_note": "Manyata Tech Park · 24x7 shifts",
+  "openings": "Hiring now",
+  "openings_note": "Applications close 2 Mar 2027",
+  "skills": ["Prometheus", "Grafana", "Splunk", "Observe", "Python", "Bash", "Terraform", "Ansible", "CloudFormation"],
+  "eligibility": "4+ yrs platform/observability role; monitoring & prod ops; Python/Bash automation; Terraform/Ansible/CloudFormation.",
+  "source": "CommBank via Jobs Frontrunner",
+  "posted": "1 Jan 2027",
+  "apply_url": "https://jobsfrontrunner.com/jobs/commbank-platform-engineer-250q9",
+  "role_art": "observability"
+}
