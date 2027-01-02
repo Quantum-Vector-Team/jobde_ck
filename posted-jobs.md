@@ -139,3 +139,4 @@ Format: - YYYY-MM-DD HH:MM IST | Company | Role | Apply URL | Instagram media id
 - 2026-12-31 17:58 IST | PDI Technologies | DevOps Engineer II (Hyderabad) | https://jobsfrontrunner.com/jobs/pdi-technologies-devops-engineer-ii-241fz | 18153343636567462 | 18036500864864248
 - 2027-01-01 08:58 IST | Antares Tech | OCI DevOps Engineer (Remote India) | https://jobsfrontrunner.com/jobs/antares-tech-oci-devops-engineer-23mx7 | 18583615201078740 | 18460149730130190
 - 2027-01-01 17:53 IST | Destm Technologies | Senior DevOps Engineer (GCP & Kubernetes) (Remote India) | https://jobsfrontrunner.com/jobs/destm-technologies-senior-devops-engineer-gcp-kubernates-23yv5 | 17955128463376359 | 18358081591280568
+- 2027-01-02 08:58 IST | HDFC Securities | Senior Cloud DevOps Engineer (Mumbai) | https://jobsfrontrunner.com/jobs/hdfc-securities-ltd-senior-cloud-devops-engineer-mumbai-25lyj | 18138819652749632 | 18075807566789340
